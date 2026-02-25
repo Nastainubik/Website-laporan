@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Laporan Keuangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>LAPORAN KEUANGAN</h1>
+
+<div class="periode">
+  <label>Per Tanggal:</label>
+  <input type="date" id="tanggalLaporan">
+</div>
+
+<!-- ================= LABA RUGI ================= -->
+<section>
+  <h2>Laporan Laba Rugi</h2>
+  <table>
+    <tr>
+      <th>Keterangan</th>
+      <th>Jumlah (Rp)</th>
+    </tr>
+
+    <tr>
+      <td>Pendapatan</td>
+      <td><input type="number" id="pendapatan"></td>
+    </tr>
+
+    <tr>
+      <td>COGS</td>
+      <td><input type="number" id="cogs"></td>
+    </tr>
+
+    <tr>
+      <td><b>Laba Kotor</b></td>
+      <td><span id="labaKotor">0</span></td>
+    </tr>
+
+    <tr>
+      <td>Beban Operasional</td>
+      <td><input type="number" id="beban"></td>
+    </tr>
+
+    <tr>
+      <td><b>Laba Bersih</b></td>
+      <td><span id="labaBersih">0</span></td>
+    </tr>
+  </table>
+</section>
+
+<hr>
+
+<!-- ================= ARUS KAS ================= -->
+<section>
+  <h2>Laporan Arus Kas</h2>
+  <table>
+    <tr>
+      <th>Keterangan</th>
+      <th>Jumlah (Rp)</th>
+    </tr>
+
+    <tr>
+      <td>Modal Masuk</td>
+      <td><input type="number" id="modalMasuk"></td>
+    </tr>
+
+    <tr>
+      <td>Kas Masuk dari Penjualan</td>
+      <td><input type="number" id="kasMasuk"></td>
+    </tr>
+
+    <tr>
+      <td>Beban Operasional (Kas Keluar)</td>
+      <td><input type="number" id="kasKeluar"></td>
+    </tr>
+
+    <tr>
+      <td>Capex</td>
+      <td><input type="number" id="capex"></td>
+    </tr>
+
+    <tr>
+      <td><b>Free Cash Flow</b></td>
+      <td><span id="freeCashFlow">0</span></td>
+    </tr>
+  </table>
+</section>
+
+<hr>
+
+<!-- ================= NERACA ================= -->
+<section>
+  <h2>Neraca</h2>
+
+  <h3>Aset</h3>
+  <table>
+    <tr>
+      <th>Keterangan</th>
+      <th>Jumlah (Rp)</th>
+    </tr>
+
+    <tr>
+      <td>Kas</td>
+      <td><span id="kasNeraca">0</span></td>
+    </tr>
+
+    <tr>
+      <td>Persediaan</td>
+      <td><input type="number" id="persediaan"></td>
+    </tr>
+
+    <tr>
+      <td>Peralatan</td>
+      <td><input type="number" id="peralatan"></td>
+    </tr>
+
+    <tr>
+      <td>Piutang</td>
+      <td><span id="totalPiutang">0</span></td>
+    </tr>
+
+    <tr>
+      <td><b>Total Aset</b></td>
+      <td><span id="totalAset">0</span></td>
+    </tr>
+  </table>
+
+  <h3>Liabilitas</h3>
+  <table>
+    <tr>
+      <td>Utang</td>
+      <td><input type="number" id="utang"></td>
+    </tr>
+
+    <tr>
+      <td><b>Total Liabilitas</b></td>
+      <td><span id="totalLiabilitas">0</span></td>
+    </tr>
+  </table>
+
+  <h3>Ekuitas</h3>
+  <table>
+    <tr>
+      <td>Modal Awal</td>
+      <td><input type="number" id="modalAwal"></td>
+    </tr>
+
+    <tr>
+      <td>Laba Bersih</td>
+      <td><span id="labaBersihNeraca">0</span></td>
+    </tr>
+
+    <tr>
+      <td><b>Total Ekuitas</b></td>
+      <td><span id="totalEkuitas">0</span></td>
+    </tr>
+  </table>
+
+  <p id="statusNeraca"></p>
+</section>
+
+<hr>
+
+<!-- ================= PIUTANG ================= -->
+<section>
+  <h2>Piutang</h2>
+  <table id="tabelPiutang">
+    <tr>
+      <th>Nama</th>
+      <th>Barang</th>
+      <th>Jumlah</th>
+    </tr>
+
+    <tr>
+      <td><input type="text"></td>
+      <td><input type="text"></td>
+      <td><input type="number" class="piutang"></td>
+    </tr>
+  </table>
+
+  <button id="tambahPiutang">Tambah Baris</button>
+</section>
+
+<script src="script.js" defer></script>
+</body>
+</html>
